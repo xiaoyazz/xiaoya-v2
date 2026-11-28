@@ -1,8 +1,28 @@
 import type { Project } from './types';
 
-// The eight projects shown in the Projects folder, in display order.
+// The nine projects shown in the Projects folder, in display order.
 // `image` is the cover screenshot in public/assets/projects; `live` is null when there is no hosted demo.
 export const projects: Project[] = [
+  {
+    id: "bookberry",
+    title: "BookBerry",
+    category: "web",
+    summary: "A full-stack web app that turns 20,000 real book reviews into sentiment analytics and explained recommendations.",
+    overview: "BookBerry analyzes 20,000 Amazon book reviews with a custom TF-IDF + Logistic Regression sentiment model, turning them into an interactive analytics dashboard, searchable book pages, and similar-book recommendations that explain each match. Imported reviews are queued on Google Cloud Pub/Sub and analyzed by a FastAPI ML service, with retries, a dead-letter queue, and idempotent writes. Built with React, TypeScript, Node.js/Express, Prisma, PostgreSQL, and Docker.",
+    tags: [
+      "Machine Learning",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "FastAPI",
+      "Pub/Sub"
+    ],
+    date: "Nov 28, 2026",
+    image: "BookBerry.jpg",
+    github: "https://github.com/xiaoyazz/BookBerry",
+    live: null
+  },
   {
     id: "lunacare",
     title: "LunaCare Doctor Portal",
