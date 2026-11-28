@@ -21,7 +21,7 @@ export const projects: Project[] = [
     date: "Nov 28, 2026",
     image: "BookBerry.jpg",
     github: "https://github.com/xiaoyazz/BookBerry",
-    live: null
+    live: "https://bookberry-2a534.web.app/"
   },
   {
     id: "lunacare",
